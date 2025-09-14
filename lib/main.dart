@@ -49,6 +49,7 @@ class Teacher extends Person {
     required this.teacherID,
     required this.subjectSpecialization,
     required this.salary
+
   });
 }
 
